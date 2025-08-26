@@ -1,0 +1,5 @@
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://pkg.go.dev/github.com/gin-gonic/gin#readme-don-t-trust-all-proxies for details.
+[GIN-debug] Environment variable PORT="3000"
+[GIN-debug] Listening and serving HTTP on :3000
+{ 127.0.0.1 - [Fri, 25 Apr 2025 12:11:02 IST] "GET /get HTTP/1.1 200 0s "Thunder Client (https://www.thunderclient.com)""} 

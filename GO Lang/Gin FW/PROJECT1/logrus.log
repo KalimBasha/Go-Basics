@@ -1,0 +1,33 @@
+{
+  "Info": "CreateFile",
+  "file": "D:/KALIM/GO Lang/Gin FW/PROJECT1/main.go:309",
+  "func": "main.Get",
+  "level": "info",
+  "msg": "Info reg-File is Creating",
+  "time": "2025-04-25T13:10:41+05:30"
+}
+{
+  "Debug": "CreateFile",
+  "file": "D:/KALIM/GO Lang/Gin FW/PROJECT1/main.go:310",
+  "func": "main.Get",
+  "level": "debug",
+  "msg": "File is creating",
+  "time": "2025-04-25T13:10:41+05:30"
+}
+{
+  "error": true,
+  "file": "D:/KALIM/GO Lang/Gin FW/PROJECT1/main.go:317",
+  "func": "main.Get",
+  "level": "error",
+  "method": "CreateFile",
+  "msg": "open a/withfield.log: The system cannot find the path specified.",
+  "time": "2025-04-25T13:10:41+05:30"
+}
+{
+  "Debug": "EndFileCreation",
+  "file": "D:/KALIM/GO Lang/Gin FW/PROJECT1/main.go:319",
+  "func": "main.Get",
+  "level": "debug",
+  "msg": "File Creation Ended",
+  "time": "2025-04-25T13:10:41+05:30"
+}
